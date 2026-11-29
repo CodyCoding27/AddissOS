@@ -1,12 +1,9 @@
 #include "idt.h"
 #include "ports.h"
 
-extern void isr0();
-extern void isr1();
 extern void irq1(void);
 
 static struct idt_entry idt[256];
-static struct idt_ptr idtp;
 
 static void idt_set_gate(uint8_t num, uint32_t base,
                          uint16_t sel, uint8_t flags)
@@ -29,13 +26,13 @@ static inline void lidt(void* base, uint16_t size)
     asm volatile("lidt %0" : : "m"(IDTR));
 }
 
-static void pic_remap()
+static void pic_remap(void)
 {
     outb(0x20, 0x11);
     outb(0xA0, 0x11);
 
-    outb(0x21, 0x20);
-    outb(0xA1, 0x28);
+    outb(0x21, 0x20);   /* master IRQ0-7  -> vectors 0x20-0x27 */
+    outb(0xA1, 0x28);   /* slave  IRQ8-15 -> vectors 0x28-0x2F */
 
     outb(0x21, 0x04);
     outb(0xA1, 0x02);
@@ -43,21 +40,22 @@ static void pic_remap()
     outb(0x21, 0x01);
     outb(0xA1, 0x01);
 
-    outb(0x21, 0x0);
-    outb(0xA1, 0x0);
+    /* Mask everything except IRQ1 (keyboard). Unmasking IRQs that have
+       no handler (like the timer) would fault the CPU as soon as sti runs. */
+    outb(0x21, 0xFD);
+    outb(0xA1, 0xFF);
 }
 
-void idt_init()
+void idt_init(void)
 {
-    idtp.limit = sizeof(idt) - 1;
-    idtp.base  = (uint32_t)&idt;
-
-    for(int i=0;i<256;i++)
+    for (int i = 0; i < 256; i++)
         idt_set_gate(i, 0, 0, 0);
 
     pic_remap();
 
+    /* vector 33 = 0x20 + IRQ1, selector 0x08 = GRUB's code segment,
+       0x8E = present, ring 0, 32-bit interrupt gate */
     idt_set_gate(33, (uint32_t)irq1, 0x08, 0x8E);
 
-    lidt(idt, sizeof(idt)-1);
+    lidt(idt, sizeof(idt) - 1);
 }

@@ -17,10 +17,7 @@ void shell_run() {
 
         while(1) {
 
-            while(!kbd_ready);
-	    char c = kbd_char;
-   	    kbd_ready = 0;
-
+            char c = keyboard_getchar();
 
             if(c == '\n') {
 
@@ -33,13 +30,14 @@ void shell_run() {
 
                 if(pos > 0) {
                     pos--;
-                    vga_put('\b');
-                    vga_put(' ');
-                    vga_put('\b');
+                    vga_put('\b');   /* vga_put erases the cell itself */
                 }
 
                 continue;
             }
+
+            if(c < 32)   /* ignore tab, esc and other control keys */
+                continue;
 
             if(pos < MAX_CMD-1) {
 
