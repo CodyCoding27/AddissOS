@@ -1,0 +1,15 @@
+┌──(wolfenstiny㉿alliedmastercomputer)-[/run/…/wolfenstiny/BIGSHOT/linux/Moscow vs AddissOS]
+└─$ bash build.sh
+[*] Assembling multiboot...
+[*] Assembling ISR...
+[*] Compiling C...
+[*] Linking...
+ld: aviso: build/kernel.elf tem um segmento LOAD com permissões RWX
+ld: shell.o: na função "shell_run":
+shell.c:(.text+0x23): undefined reference to `keyboard_getchar'
+ld: shell.c:(.text+0x39): undefined reference to `keyboard_getchar'
+ld: shell.c:(.text+0x6e): undefined reference to `keyboard_getchar'
+ld: shell.c:(.text+0xa5): undefined reference to `keyboard_getchar'
+                                                                                                                                                                      
+┌──(wolfenstiny㉿alliedmastercomputer)-[/run/…/wolfenstiny/BIGSHOT/linux/Moscow vs AddissOS]
+└─$ 
