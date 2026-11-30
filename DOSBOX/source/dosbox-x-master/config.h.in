@@ -1,0 +1,428 @@
+/* config.h.in.  Generated from configure.ac by autoheader.  */
+
+
+/*
+ *  Copyright (C) 2002-2021  The DOSBox Team
+ *
+ *  This program is free software; you can redistribute it and/or modify
+ *  it under the terms of the GNU General Public License as published by
+ *  the Free Software Foundation; either version 2 of the License, or
+ *  (at your option) any later version.
+ *
+ *  This program is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU Library General Public License for more details.
+ *
+ *  You should have received a copy of the GNU General Public License along
+ *  with this program; if not, write to the Free Software Foundation, Inc.,
+ *  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.
+ */
+
+
+/* Define if building universal (internal helper macro) */
+#undef AC_APPLE_UNIVERSAL_BUILD
+
+/* Compiling on BSD */
+#undef BSD
+
+/* Determines if the compilers supports always_inline attribute. */
+#undef C_ATTRIBUTE_ALWAYS_INLINE
+
+/* Determines if the compilers supports fastcall attribute. */
+#undef C_ATTRIBUTE_FASTCALL
+
+/* Define to 1 to use FFMPEG libavcodec for video capture */
+#undef C_AVCODEC
+
+/* Define to 1 to use Direct3D shaders */
+#undef C_D3DSHADERS
+
+/* Define to 1 to enable internal debugger, requires libcurses */
+#undef C_DEBUG
+
+/* Define if D3D11 is available */
+#undef C_DIRECT3D
+
+/* Define to 1 if you want parallel pass-through support (Win32, Linux and
+   BSD). */
+#undef C_DIRECTLPT
+
+/* Define to 1 if you want serial pass-through support (Win32, Posix and
+   OS/2). */
+#undef C_DIRECTSERIAL
+
+/* Define to 1 to use RPC debugger agent support */
+#undef C_DOSBOX_AGENT
+
+/* Define to 1 to use x86/x64 dynamic cpu core */
+#undef C_DYNAMIC_X86
+
+/* Define to 1 to use recompiling cpu core */
+#undef C_DYNREC
+
+/* Targeting Emscripten */
+#undef C_EMSCRIPTEN
+
+/* Define to 1 to enable libfluidsynth MIDI synthesis */
+#undef C_FLUIDSYNTH
+
+/* Force SDL drawn menus */
+#undef C_FORCE_MENU_SDLDRAW
+
+/* Define to 1 to enable floating point emulation */
+#undef C_FPU
+
+/* Define to 1 to use a x86/x64 assembly fpu core */
+#undef C_FPU_X86
+
+/* Define to 1 to enable freetype support */
+#undef C_FREETYPE
+
+/* Define to 1 to enable game link headless mode */
+#undef C_GAMELINK
+
+/* Determines if the compilers supports attributes for structures. */
+#undef C_HAS_ATTRIBUTE
+
+/* Determines if the compilers supports __builtin_expect for branch
+   prediction. */
+#undef C_HAS_BUILTIN_EXPECT
+
+/* Define to 1 if you have the DukTape ECMAScript library */
+#undef C_HAVE_DUKTAPE
+
+/* Define to 1 if you have linux/kvm.h and KVM virtualization */
+#undef C_HAVE_LINUX_KVM
+
+/* Define to 1 if you have the mach_vm_remap function */
+#undef C_HAVE_MACH_VM_REMAP
+
+/* Define to 1 if you have the memfd_create function */
+#undef C_HAVE_MEMFD_CREATE
+
+/* Define to 1 if you have the mmap function */
+#undef C_HAVE_MMAP
+
+/* Define to 1 if you have the mprotect function */
+#undef C_HAVE_MPROTECT
+
+/* Define to 1 if you have the posix_memalign function */
+#undef C_HAVE_POSIX_MEMALIGN
+
+/* Define to 1 to enable heavy debugging, also have to enable C_DEBUG */
+#undef C_HEAVY_DEBUG
+
+/* Targeting HX DOS extender */
+#undef C_HX_DOS
+
+/* Define to 1 to use iconv */
+#undef C_ICONV
+
+/* Define to 1 to use Win32 functions in iconv backend */
+#undef C_ICONV_WIN32
+
+/* Define to 1 to enable IPX over Internet networking, requires SDL_net */
+#undef C_IPX
+
+/* Define to 1 if you have libpng */
+#undef C_LIBPNG
+
+/* Define to 1 if you have libz */
+#undef C_LIBZ
+
+/* Define if Metal is available */
+#undef C_METAL
+
+/* Define to 1 to enable internal modem support, requires SDL_net */
+#undef C_MODEM
+
+/* Define to 1 to enable Monitor Console support, TCP requires SDL_net, Unix
+   Domain Socket is Linux only */
+#undef C_MONITOR
+
+/* Define to 1 to enable MT32 emulation */
+#undef C_MT32
+
+/* Define to 1 to use opengl display output support */
+#undef C_OPENGL
+
+/* Make an OSFREE build */
+#undef C_OSFREE
+
+/* Define to 1 to enable ethernet pass-through, requires libpcap */
+#undef C_PCAP
+
+/* Define to 1 to enable printer emulation */
+#undef C_PRINTER
+
+/* Define to 1 to alter the simpler render scalers to operate only on the full
+   scanline instead of detecting differences. This is a performance adjustment
+   for slow or embedded systems */
+#undef C_SCALER_FULL_LINE
+
+/* Set to 1 to enable SDL 1.x support */
+#undef C_SDL1
+
+/* Set to 1 to enable SDL 2.x support */
+#undef C_SDL2
+
+/* Indicate whether SDL2_net is present */
+#undef C_SDL2_NET
+
+/* Set to 1 to enable SDL 2.x support */
+#undef C_SDL3
+
+/* Indicate whether SDL_net is present */
+#undef C_SDL_NET
+
+/* Define to 1 if you have setpriority support */
+#undef C_SET_PRIORITY
+
+/* Define to 1 to enable userspace TCP/IP emulation, requires libslirp */
+#undef C_SLIRP
+
+/* Define to 1 to enable screenshots, requires libpng */
+#undef C_SSHOT
+
+/* The type of cpu this target has */
+#undef C_TARGETCPU
+
+/* Define to 1 to use a unaligned memory access */
+#undef C_UNALIGNED_MEMORY
+
+/* define to 1 to enable X11 support */
+#undef C_X11
+
+/* define to 1 if XKBrules.h is present */
+#undef C_X11_EXT_XKBRULES
+
+/* define to 1 if you have XKBlib.h and X11 lib */
+#undef C_X11_XKB
+
+/* define to 1 if XKBfile.h is present */
+#undef C_X11_XKBFILE
+
+/* define to 1 if you have XRandr.h and X11 lib */
+#undef C_X11_XRANDR
+
+/* Define to 1 to enable XBRZ scaler */
+#undef C_XBRZ
+
+/* Determines if the function clock_gettime is available. */
+#undef DB_HAVE_CLOCK_GETTIME
+
+/* libm does not include powf */
+#undef DB_HAVE_NO_POWF
+
+/* struct dirent has d_type */
+#undef DIRENT_HAS_D_TYPE
+
+/* environ can be included */
+#undef ENVIRON_INCLUDED
+
+/* environ can be linked */
+#undef ENVIRON_LINKED
+
+/* Compiling on Haiku */
+#undef HAIKU
+
+/* Define to 1 to use ALSA for MIDI */
+#undef HAVE_ALSA
+
+/* Define to 1 if you have the <d3d11.h> header file. */
+#undef HAVE_D3D11_H
+
+/* Define to 1 to use Direct3D 9 display output support */
+#undef HAVE_D3D9_H
+
+/* Define to 1 if you have the <d3dcompiler.h> header file. */
+#undef HAVE_D3DCOMPILER_H
+
+/* Define to 1 if you have the <dxgi.h> header file. */
+#undef HAVE_DXGI_H
+
+/* Define to 1 if you have the <inttypes.h> header file. */
+#undef HAVE_INTTYPES_H
+
+/* Define to 1 if you have the 'asound' library (-lasound). */
+#undef HAVE_LIBASOUND
+
+/* Define to 1 if you have the <netinet/in.h> header file. */
+#undef HAVE_NETINET_IN_H
+
+/* Define to 1 if you have the <pwd.h> header file. */
+#undef HAVE_PWD_H
+
+/* Define to 1 if you have the 'realpath' function. */
+#undef HAVE_REALPATH
+
+/* Define to 1 if you have the <SDL2/SDL_net.h> header file. */
+#undef HAVE_SDL2_SDL_NET_H
+
+/* Define to 1 if you have the <SDL_net.h> header file. */
+#undef HAVE_SDL_NET_H
+
+/* Define to 1 if you have the <stdint.h> header file. */
+#undef HAVE_STDINT_H
+
+/* Define to 1 if you have the <stdio.h> header file. */
+#undef HAVE_STDIO_H
+
+/* Define to 1 if you have the <stdlib.h> header file. */
+#undef HAVE_STDLIB_H
+
+/* Define to 1 if you have the <strings.h> header file. */
+#undef HAVE_STRINGS_H
+
+/* Define to 1 if you have the <string.h> header file. */
+#undef HAVE_STRING_H
+
+/* Define to 1 if you have the <sys/socket.h> header file. */
+#undef HAVE_SYS_SOCKET_H
+
+/* Define to 1 if you have the <sys/stat.h> header file. */
+#undef HAVE_SYS_STAT_H
+
+/* Define to 1 if you have the <sys/types.h> header file. */
+#undef HAVE_SYS_TYPES_H
+
+/* Define to 1 if you have the <unistd.h> header file. */
+#undef HAVE_UNISTD_H
+
+/* Whether iconv uses const char** */
+#undef ICONV_CONST_CHAR
+
+/* Compiling on GNU/Linux */
+#undef LINUX
+
+/* Compiling on Mac OS X */
+#undef MACOSX
+
+/* Compiling on OS/2 EMX */
+#undef OS2
+
+/* Name of package */
+#undef PACKAGE
+
+/* Define to the address where bug reports for this package should be sent. */
+#undef PACKAGE_BUGREPORT
+
+/* Define to the full name of this package. */
+#undef PACKAGE_NAME
+
+/* Define to the full name and version of this package. */
+#undef PACKAGE_STRING
+
+/* Define to the one symbol short name of this package. */
+#undef PACKAGE_TARNAME
+
+/* Define to the home page for this package. */
+#undef PACKAGE_URL
+
+/* Define to the version of this package. */
+#undef PACKAGE_VERSION
+
+/* Compiling on RISC OS */
+#undef RISCOS
+
+/* Define to 1 if all of the C89 standard headers exist (not just the ones
+   required in a freestanding environment). This macro is provided for
+   backward compatibility; new code need not use it. */
+#undef STDC_HEADERS
+
+/* Define to 1 if your <sys/time.h> declares 'struct tm'. */
+#undef TM_IN_SYS_TIME
+
+/* Version number of package */
+#undef VERSION
+
+/* Define WORDS_BIGENDIAN to 1 if your processor stores words with the most
+   significant byte first (like Motorola and SPARC, unlike Intel). */
+#if defined AC_APPLE_UNIVERSAL_BUILD
+# if defined __BIG_ENDIAN__
+#  define WORDS_BIGENDIAN 1
+# endif
+#else
+# ifndef WORDS_BIGENDIAN
+#  undef WORDS_BIGENDIAN
+# endif
+#endif
+
+/* Number of bits in a file offset, on hosts where this is settable. */
+#undef _FILE_OFFSET_BITS
+
+/* Define to 1 on platforms where this makes off_t a 64-bit type. */
+#undef _LARGE_FILES
+
+/* Number of bits in time_t, on hosts where this is settable. */
+#undef _TIME_BITS
+
+/* Define to 1 on platforms where this makes time_t a 64-bit type. */
+#undef __MINGW_USE_VC2005_COMPAT
+
+/* Define to empty if 'const' does not conform to ANSI C. */
+#undef const
+
+/* Define to '__inline__' or '__inline' if that's what the C compiler
+   calls it, or to nothing if 'inline' is not supported under any name.  */
+#ifndef __cplusplus
+#undef inline
+#endif
+
+/* Define as 'unsigned int' if <stddef.h> doesn't define. */
+#undef size_t
+
+#if C_ATTRIBUTE_ALWAYS_INLINE
+#define INLINE inline __attribute__((always_inline))
+#else
+#define INLINE inline
+#endif
+
+#if C_ATTRIBUTE_FASTCALL
+#define DB_FASTCALL __attribute__((fastcall))
+#else
+#define DB_FASTCALL
+#endif
+
+#if C_HAS_ATTRIBUTE
+#define GCC_ATTRIBUTE(x) __attribute__ ((x))
+#else
+#define GCC_ATTRIBUTE(x) /* attribute not supported */
+#endif
+
+#if C_HAS_BUILTIN_EXPECT
+#define GCC_UNLIKELY(x) __builtin_expect((x),0)
+#define GCC_LIKELY(x) __builtin_expect((x),1)
+#else
+#define GCC_UNLIKELY(x) (x)
+#define GCC_LIKELY(x) (x)
+#endif
+
+
+#if !defined(FLUIDINC)
+#include <cstdint>
+
+typedef uintptr_t Bitu;
+typedef intptr_t Bits;
+#endif
+
+
+/*
+  Define HAS_CDIRECTLPT as 1 if C_DIRECTLPT is defined (as 1) *and* parallel
+  pass-through is available on the current platform. It is only available on
+  x86{_64} with Windows or BSD, and on Linux.
+  We cannot override the value of C_DIRECTLPT, because configure will replace
+  "#undef C_DIRECTLPT" or "#define C_DIRECTLPT 0" with "#define C_DIRECTLPT 1".
+*/
+#ifdef C_DIRECTLPT
+#if ((defined __i386__ || defined __x86_64__ || defined _M_IX86 || defined _M_X64) && \
+     (defined WIN32 || defined BSD || defined __CYGWIN__)) || \
+     /* WIN32 is not defined by default on Cygwin */ \
+    defined LINUX /* Linux, including non-x86 (e.g. Raspberry Pi) */
+#define HAS_CDIRECTLPT 1
+#endif
+#endif // C_DIRECTLPT
+#ifndef HAS_CDIRECTLPT
+#define HAS_CDIRECTLPT 0
+#endif

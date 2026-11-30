@@ -1,0 +1,2 @@
+Welcome to AddissOS.
+This file came from the FAT32 disk.
