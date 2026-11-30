@@ -1,6 +1,6 @@
 # AddissOS
 
-AddissOS is a small 32-bit x86 hobby operating system with a DOS-like command interpreter, native ELF32/i386 applications, and an optional pink-and-gold desktop.
+AddissOS is a small 32-bit x86 hobby operating system with a DOS-like command interpreter, native ELF32/i386 applications, and an optional desktop.
 
 ## Build and run
 
